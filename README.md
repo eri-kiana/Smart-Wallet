@@ -68,10 +68,10 @@ GitHub: https://github.com/eri-kiana
 ## 📸 Screenshots
 
 ### Dashboard
-![Dashboard](public/screenshots/Dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Transaction History
-![History](public/screenshots/History.png)
+![History](screenshots/History.png)
 
 ### Add Transaction
-![Transaction](public/screenshots/Transaction.png)
+![Transaction](screenshots/Transaction.png)
