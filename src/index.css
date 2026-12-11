@@ -1,0 +1,78 @@
+
+@import "tailwindcss";
+
+html, body, #root {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    background-color: #080D1A;
+}
+
+:root {
+  /* Dark Mode */
+  --wallet-bg: #080D1A;
+  --wallet-card: #111C30;
+  --wallet-primary: #2563EB;
+  --wallet-neon: #38BDF8;
+  --wallet-text: #F1F5F9;
+}
+
+[data-theme="light"] {
+  /* Light Mode */
+  --wallet-bg: #F1F5F9;
+  --wallet-card: #FFFFFF;
+  --wallet-primary: #2563EB;
+  --wallet-neon: #0284C7;
+  --wallet-text: #0F172A;
+}
+
+@theme {
+  --color-wallet-bg: var(--wallet-bg);
+  --color-wallet-card: var(--wallet-card);
+  --color-wallet-primary: var(--wallet-primary);
+  --color-wallet-neon: var(--wallet-neon);
+  --color-wallet-text: var(--wallet-text);
+  --color-wallet-income: #22C55E;
+  --color-wallet-expense: #F87171;
+}
+
+
+.rmdp-wrapper {
+  background-color: #111C30 !important;
+  border: 1px solid #2563EB !important;
+  border-radius: 16px !important;
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.15);
+}
+
+.rmdp-calendar {
+  background-color: #111C30 !important;
+  color: white !important;
+}
+
+.rmdp-header-values {
+  color: #38BDF8 !important;
+}
+
+.rmdp-week-day {
+  color: #38BDF8 !important;
+}
+
+.rmdp-day span {
+  color: white;
+}
+
+.rmdp-day:not(.rmdp-disabled):hover span {
+  background-color: #2563EB !important;
+}
+
+.rmdp-day.rmdp-selected span {
+  background-color: #2563EB !important;
+  color: white !important;
+}
+
+.rmdp-arrow {
+  border-color: #38BDF8 !important;
+}
+
