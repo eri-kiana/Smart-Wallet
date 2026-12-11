@@ -64,3 +64,14 @@ This project is part of my Front-End Development learning journey and is continu
 **Kiana**
 
 GitHub: https://github.com/eri-kiana
+
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](public/screenshots/Dashboard.png)
+
+### Transaction History
+![History](public/screenshots/History.png)
+
+### Add Transaction
+![Transaction](public/screenshots/Transaction.png)
