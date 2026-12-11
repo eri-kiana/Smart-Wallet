@@ -10,7 +10,6 @@ Smart Wallet is a web application designed to manage cryptocurrency transactions
 - **Transactions:** Add, view, filter, and delete transactions.
 - **Buy & Sell:** Manage cryptocurrency buy and sell transactions.
 - **Currency Conversion:** Switch between Toman and Dollar.
-- **Theme Customization:** Toggle between Dark and Light modes.
 - **Charts:** Visualize financial data through interactive charts.
 - **Local Storage:** Persist transaction data between page reloads.
 - **API Integration:** Fetch cryptocurrency market data.
